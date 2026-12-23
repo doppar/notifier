@@ -1,5 +1,14 @@
 # Release Notes
 
+## v4.1.1 - 2026-12-23
+
+### What's Changed
+
+* ci: test on PHP 8.6 by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/notifier/pull/18
+* Register the launcher for package discovery by [@techmahedy](https://github.com/techmahedy) in https://github.com/doppar/notifier/pull/19
+
+**Full Changelog**: https://github.com/doppar/notifier/compare/v4.1.0...v4.1.1
+
 ## v4.1.0 - 2026-10-07
 
 ### What's Changed
